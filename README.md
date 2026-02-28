@@ -9,8 +9,8 @@ Este proyecto forma parte de la asignatura de **Programación Web** y busca alin
 
 ## 👥 Equipo de Trabajo: "White Migos"
 * **Integrante 1:** Torres Gutierrez Jorge
-* **Integrante 2:** 
-* **Integrante 3:** 
+* **Integrante 2:** Serrano Cruz Raúl Evodio
+* **Integrante 3:** Alamilla Abarca David Ezequiel 
 
 
 ---
